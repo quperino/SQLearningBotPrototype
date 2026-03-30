@@ -1,0 +1,70 @@
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+amplicode.xml
+
+# Eclipse
+.classpath
+.project
+.settings/
+.metadata/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# NetBeans
+nbproject/
+nb-configuration.xml
+
+# Build tools (Maven, Gradle)
+target/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven wrapper
+.mvn/wrapper/maven-wrapper.jar
+!/.mvn/wrapper/maven-wrapper.properties
+
+# Gradle wrapper
+.gradle/
+gradle/
+gradlew
+gradlew.bat
+
+# Logs
+logs/
+*.log
+
+# Secrets
+**/application_secret.properties
+
+# Environment variables
+.env
+
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.pid
+*.swp
+*.swo
+*.lock
+
+# Other
+*.log
+*.bak
+*.orig
+*.rej
